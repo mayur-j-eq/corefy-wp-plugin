@@ -1,0 +1,23 @@
+{
+    "name": "biaxol/corefy-wp-plugin",
+    "description": "WordPress plugin for Corefy API integration.",
+    "type": "wordpress-plugin",
+    "require": {
+        "biaxol/corefy-api-client": "*"
+    },
+    "require-dev": {
+        "roave/security-advisories": "dev-latest"
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://gitlab.com/tacoscompany/biaxol/dependency/corefy-api-library.git"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Corefy\\WordPress\\": "src/"
+        }
+    },
+    "minimum-stability": "dev"
+}
